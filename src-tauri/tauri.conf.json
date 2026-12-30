@@ -38,7 +38,7 @@
   },
   "plugins": {
     "updater": {
-      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDNDOThCNTgxQ0ZDQTM5ODcKUldTSE9jclBnYldZUEVncTNhcTU3Ym1hUjVhWUJNMVVpNFBUWWUxWmhXSDlnNjU2WEhEb2hZcmEK",
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDUwREIzOEUwMEMyQThCQTUKUldTbGl5b000RGpiVU1Sazl6NC9ZWURaNzRVd1pPZzZLM0RUcm1XdkhCMXM0ekdTREhEZXhCbnEK",
       "endpoints": ["https://github.com/CrewMate-Flight-Sim/CrewMateMD11/releases/latest/download/latest.json"]
     }
   }
