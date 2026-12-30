@@ -84,4 +84,4 @@ Contributions are welcome! Check out the [Contribution Guidelines](.github/Contr
 
 This project is licensed under the GNU GPLv3.
 
-This project is not endorsed by or affiliated with Microsoft or Inibuilds.
+This project is not endorsed by or affiliated with Microsoft or TFDi Design.
